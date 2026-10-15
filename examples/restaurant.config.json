@@ -17,7 +17,18 @@
     "gallery": true,
     "contact": true,
     "restaurant_menu": true,
-    "qr_menu": true
+    "qr_menu": true,
+    "contact_forms": true,
+    "lead_management": true,
+    "whatsapp_contact": true,
+    "menu_whatsapp_share": true,
+    "guest_registration": true,
+    "satisfaction_surveys": true,
+    "analytics_dashboard": true,
+    "appointments_reservations": false,
+    "customer_loyalty": false,
+    "review_requests": false,
+    "multi_branch": false
   },
   "workflow": {
     "phase": "questionnaire",

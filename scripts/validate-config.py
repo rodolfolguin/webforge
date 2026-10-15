@@ -19,5 +19,10 @@ if not isinstance(w.get('designApproved'),bool):errors.append('Aprobación invá
 if not isinstance(m,dict) or any(not isinstance(x,bool) for x in m.values()):errors.append('Módulos inválidos')
 if m.get('qr_menu') and not m.get('restaurant_menu'):errors.append('QR necesita menú restaurante')
 if any(x in json.dumps(data).lower() for x in ('service_role_key','private_key','api_token','secret_key')):errors.append('Posible secreto')
+dependencies={'lead_management':['contact_forms'],'menu_whatsapp_share':['restaurant_menu','whatsapp_contact'],'guest_registration':['restaurant_menu'],'satisfaction_surveys':['guest_registration']}
+for feature,deps in dependencies.items():
+ if m.get(feature):
+  for dep in deps:
+   if not m.get(dep):errors.append(feature+' necesita '+dep)
 if errors:print('ERROR: '+'; '.join(errors));sys.exit(1)
 print('OK: configuración válida')
