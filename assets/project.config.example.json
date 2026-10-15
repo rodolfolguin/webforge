@@ -1,0 +1,26 @@
+{
+  "project": {
+    "name": "Mi negocio",
+    "slug": "mi-negocio",
+    "type": "corporate",
+    "locale": "es-CL"
+  },
+  "infrastructure": {
+    "database": "supabase",
+    "hosting": "vercel",
+    "repository": "private",
+    "domain": null
+  },
+  "modules": {
+    "news": true,
+    "promotions": true,
+    "gallery": true,
+    "contact": true,
+    "restaurant_menu": false,
+    "qr_menu": false
+  },
+  "workflow": {
+    "phase": "questionnaire",
+    "designApproved": false
+  }
+}

@@ -1,0 +1,57 @@
+generator client {
+ provider = "prisma-client-js"
+}
+datasource db {
+ provider = "postgresql"
+ url = env("DATABASE_URL")
+}
+enum Role {
+ ADMIN
+ EDITOR
+}
+enum PublicationStatus {
+ DRAFT
+ PUBLISHED
+ ARCHIVED
+}
+model User {
+ id String @id @default(cuid())
+ email String @unique
+ role Role @default(EDITOR)
+ createdAt DateTime @default(now())
+}
+model Page {
+ id String @id @default(cuid())
+ slug String @unique
+ title String
+ status PublicationStatus @default(DRAFT)
+ sections Section[]
+ updatedAt DateTime @updatedAt
+}
+model Section {
+ id String @id @default(cuid())
+ pageId String
+ page Page @relation(fields:[pageId],references:[id],onDelete:Cascade)
+ kind String
+ position Int
+ visible Boolean @default(true)
+ content Json
+ @@index([pageId,position])
+}
+model Post {
+ id String @id @default(cuid())
+ slug String @unique
+ title String
+ body String
+ status PublicationStatus @default(DRAFT)
+ publishedAt DateTime?
+ updatedAt DateTime @updatedAt
+}
+model Promotion {
+ id String @id @default(cuid())
+ title String
+ description String?
+ startsAt DateTime?
+ endsAt DateTime?
+ enabled Boolean @default(false)
+}

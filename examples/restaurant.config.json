@@ -1,0 +1,26 @@
+{
+  "project": {
+    "name": "Restaurante Demo",
+    "slug": "restaurante-demo",
+    "type": "restaurant",
+    "locale": "es-CL"
+  },
+  "infrastructure": {
+    "database": "supabase",
+    "hosting": "vercel",
+    "repository": "private",
+    "domain": null
+  },
+  "modules": {
+    "news": true,
+    "promotions": true,
+    "gallery": true,
+    "contact": true,
+    "restaurant_menu": true,
+    "qr_menu": true
+  },
+  "workflow": {
+    "phase": "questionnaire",
+    "designApproved": false
+  }
+}

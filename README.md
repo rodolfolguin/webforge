@@ -1,3 +1,17 @@
 # WebForge v1.0
 
-Skill universal para crear sitios web administrables. Consulta SKILL.md después de instalar el paquete.
+Skill universal de creación guiada de sitios web administrables, con GitHub, Supabase o PostgreSQL, hosting y personalización final mediante prompt visual.
+
+Contiene instrucciones SKILL.md, referencias técnicas, scripts, schemas y un starter Next.js/Prisma.
+
+**Estado: starter técnico, no CMS listo para producción.** El agente implementa y verifica las funcionalidades reales antes de publicar.
+
+## Uso
+Instalar o clonar este repositorio en la carpeta de Skills de un agente compatible, o indicarle que lea SKILL.md.
+Iniciar: "Usa WebForge para crear una web. Comienza por el cuestionario y solicita mi prompt visual al finalizar la plataforma base."
+
+## Prueba
+python3 scripts/validate-config.py examples/restaurant.config.json
+python3 scripts/scaffold.py --config examples/restaurant.config.json --output /tmp/webforge-demo
+
+Nunca guardar credenciales reales en Git. GitHub Pages no ejecuta aplicaciones Next.js con backend.
