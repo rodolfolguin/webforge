@@ -3,7 +3,7 @@ name: webforge
 description: Skill universal para webs administrables, CRM/leads, formularios/correo, WhatsApp, encuestas y dashboards con diseño posterior.
 ---
 
-# WebForge v1.1
+# WebForge v1.2
 
 ## Cuándo utilizarla
 Cuando el usuario solicite crear, instalar, desarrollar o desplegar una web con WebForge.
@@ -17,7 +17,7 @@ Cuando el usuario solicite crear, instalar, desarrollar o desplegar una web con 
 6. Generar esqueleto mediante scripts/scaffold.py y starter/. El starter NO es un CMS terminado. Implementar las funcionalidades solicitadas y verificarlas.
 7. Preparar CI/CD, preview y despliegue según references/deployment.md. Nunca aplicar migraciones destructivas automáticamente.
 8. Implementar formularios reales con correo, rol gestor de leads, WhatsApp, visitas, encuestas y dashboard si están activos. Verificar consentimiento, proveedor autorizado y distinción entre clic QR y asistencia real. Comprobar responsividad en móviles, tablets y escritorio.
-9. Validar SEO/IA y comprobar references/acceptance.md con evidencias.
+9. Aplicar references/seo-ai.md a cada ruta pública. Completar el registro de páginas de starter/seo.ts, validar los contenidos SEO/GEO en HTML servido y comprobar references/acceptance.md con evidencias.
 10. Tras verificar la plataforma base, DETENERSE y solicitar prompt de diseño. Seguir references/design-workflow.md.
 11. Publicar la versión final únicamente tras aprobación y pruebas. Documentar avances en docs/STATUS.md.
 

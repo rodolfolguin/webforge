@@ -12,6 +12,8 @@ if dest.exists():sys.exit('Destino existente; no sobrescribir')
 shutil.copytree(root/'starter',dest)
 config=json.loads(Path(args.config).read_text(encoding='utf-8'))
 (dest/'project.config.json').write_text(json.dumps(config,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+identity={'name':config['project']['name'],'locale':config['project'].get('locale','es-CL')}
+(dest/'identity.json').write_text(json.dumps(identity,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 (dest/'docs').mkdir(exist_ok=True)
 (dest/'docs/STATUS.md').write_text('# Estado\n\nStarter técnico creado; falta implementar autenticación, CMS y módulos. No apto para producción.\n')
 p=dest/'package.json';package=json.loads(p.read_text());package['name']=config['project']['slug'];p.write_text(json.dumps(package,indent=2)+'\n')

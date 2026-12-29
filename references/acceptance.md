@@ -26,3 +26,5 @@ Registrar pruebas, evidencia y pendientes en docs/STATUS.md. No afirmar terminac
 - [ ] Dashboard distingue QR, visitas, invitaciones, respuestas y leads con métricas reales
 - [ ] Sitio/panel responsivos probados móvil/tablet/escritorio y accesibles con teclado
 - [ ] Integraciones de terceros y costes aprobados; exportaciones PII protegidas
+- [ ] Preview con noindex y sin entradas públicas. Producción con canonical HTTPS, idioma y datos JSON-LD coherentes con el contenido.
+- [ ] Verificar robots.txt, sitemap.xml y llms.txt con el dominio real y sin información privada.

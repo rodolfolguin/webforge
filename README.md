@@ -1,4 +1,4 @@
-# WebForge v1.1
+# WebForge v1.2
 
 Skill universal de creación guiada de sitios web administrables, con GitHub, Supabase o PostgreSQL, hosting y personalización final mediante prompt visual.
 
@@ -20,3 +20,9 @@ Nunca guardar credenciales reales en Git. GitHub Pages no ejecuta aplicaciones N
 Formularios con aviso por email, gestión de leads con rol exclusivo, WhatsApp, compartir carta, registro voluntario de clientes/visitas, encuestas CSAT/NPS, dashboard y responsive en todos los dispositivos. También se ofrecen reservas, fidelización, multisucursal y automatizaciones opt-in. Detalle en references/lead-management.md, references/whatsapp-restaurant.md, references/satisfaction-analytics.md, references/responsive.md y references/optional-growth.md.
 
 **Nota:** las especificaciones de módulos no equivalen a una implementación operativa; el agente debe construirlas y probarlas.
+
+## SEO y GEO en la versión 1.2
+
+Cada sitio generado incluye metadatos, idioma, URL canónica, Open Graph, tarjetas sociales, datos estructurados JSON-LD, robots.txt, sitemap.xml y un resumen público llms.txt. El generador toma el nombre y el idioma de la configuración. No copia secretos al registro de páginas.
+
+Por defecto, los entornos de prueba solicitan que los buscadores no los indexen. Para publicar, configura en el entorno de producción NEXT_PUBLIC_SITE_URL con el origen HTTPS, SITE_DESCRIPTION con una descripción pública aprobada y SEARCH_INDEXABLE=true. Vuelve a compilar. Consulta [la guía de SEO y GEO](references/seo-ai.md) para añadir rutas, comprobar las salidas y adaptar el contenido.
